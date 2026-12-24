@@ -1,0 +1,6 @@
+#!/bin/bash
+set -euo pipefail
+project_dir="$(cd "$(dirname "$0")/../../.." && pwd)"
+cd "$project_dir"
+exec ./"Launch Course Companion.command" >> data/application.log 2>&1
+
